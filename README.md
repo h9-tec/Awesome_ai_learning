@@ -6,8 +6,8 @@ A curated map of AI learning resources that actually deliver. No "make money wit
 
 | Track | Who it's for | What you'll do |
 |---|---|---|
-| **Track 1: Study AI as a Field** | Future ML/AI engineers and researchers | Write code, touch math, build models from scratch |
-| **Track 2: Use AI Effectively** | Professionals, managers, students, creators | Master AI tools for real work, no coding required |
+| [**Track 1: Study AI as a Field**](#track-1-study-ai-as-a-field) | Future ML/AI engineers and researchers | Write code, touch math, build models from scratch |
+| [**Track 2: Use AI Effectively**](#track-2-use-ai-effectively-no-code-required) | Professionals, managers, students, creators | Master AI tools for real work, no coding required |
 
 **Difficulty legend:**
 
