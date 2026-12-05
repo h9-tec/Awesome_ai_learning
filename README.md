@@ -95,6 +95,8 @@ Models in notebooks are hobbies. Models in production are careers.
 | [Made With ML](https://madewithml.com) (Goku Mohandas) | 🔴 | Free | End-to-end MLOps: design, develop, deploy, iterate, with production-grade code. Battle-tested and open. |
 | [Anthropic: Building Effective Agents](https://www.anthropic.com/research/building-effective-agents) | 🟡 | Free | Short, sober engineering guidance on when you need an agent and when a simple workflow beats one. Rare anti-hype writing from a frontier lab. |
 
+
+- [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) - A source-code case study of JSON drawing instructions, replayable visual outputs and human-reviewed model comparisons; shows why valid JSON can still render an incorrect explanation. Source and playback are free; new generation needs API keys.
 ### Staying Current (Without Drowning)
 
 | Resource | Level | Cost | Why it earns its place |
