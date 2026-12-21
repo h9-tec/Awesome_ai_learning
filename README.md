@@ -95,6 +95,8 @@ Models in notebooks are hobbies. Models in production are careers.
 | [Made With ML](https://madewithml.com) (Goku Mohandas) | 🔴 | Free | End-to-end MLOps: design, develop, deploy, iterate, with production-grade code. Battle-tested and open. |
 | [Anthropic: Building Effective Agents](https://www.anthropic.com/research/building-effective-agents) | 🟡 | Free | Short, sober engineering guidance on when you need an agent and when a simple workflow beats one. Rare anti-hype writing from a frontier lab. |
 
+
+- [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) - Inspect a Python permission dispatcher for a tutoring skill and rerun scripted confirmation, restricted-action and source-quote checks; mock evaluation needs no API key.
 ### Staying Current (Without Drowning)
 
 | Resource | Level | Cost | Why it earns its place |
